@@ -1,0 +1,29 @@
+/*
+colores foto
+blanco:#fbfff0
+verde:#00a153
+
+ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-image: url(/assets/img/pasto.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size:cover ;
+  background-attachment: fixed;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* 
+ laptop 
+@media(max-width:1024px){}
+ tablet 
+@media(max-width:768px){}
+movile 
+@media(max-width:480px){} */

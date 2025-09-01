@@ -1,0 +1,71 @@
+Quiero desarollar una aplicacion de division de equipos de futbol,
+el ususario ingresa a la app,primero selecciona el tipo
+de partido,puede ser de 5,7,9,11
+despues carga cada jugador poniendo el nombre y al lado seleccionando el nivel
+los niveles son:
+	0_para que te traje
+	1_intermitente,esta y no esta
+	2_que jugador nos perdimos
+
+la app divide por nivel en 2,ejemplo:
+si hay 4 nivel 2 le pone de a cada equipo,
+si hay 3 nivel 2 le pone 2 a un equipo y al otro uno,pero trata de igualar
+el valor total con los niveles uno.
+al final ambos equipos deben tener un valor de nivel parecido o cercano
+sin haber tanta diferencia.
+
+la app procede a mostrar al usuario los equipos divididos.
+
+con la informacion que te acabo de dar quiero que me lo dividas por caso de uso
+y por tareas para poder desarollarlo por partes,
+los lenguajes a utilizar seran,html,css y js.
+
+
+
+aplicacion a desarollar:
+division de equipos,
+elegir de cuanto se juega:
+	5,7,11
+
+separar jugadores por niveles
+	0_para que te traje
+	1_intermitente,esta y no esta
+	2_que jugador nos perdimos
+
+separar por secciones 
+tratar de que tengan el mismo valor de numero
+
+
+
+
+
+
+
+//////////////////////////////////////////////////////////////////////////////////
+Agregar un jugador a un equipo existente:
+
+equipos[0].push("Martin"); // Ahora el equipo 1 tiene 3 jugadores
+
+array bi dimensional
+
+let equipos = [
+  ["Dario", "Luis"],
+  ["Jose", "Pedro"]
+];
+
+num ramdom
+
+let numero = Math.floor(Math.random() * 2);
+
+
+// agregar al final
+frutas.push("naranja"); 
+
+// quitar del final
+frutas.pop(); 
+
+
+
+
+
+

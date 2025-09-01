@@ -1,0 +1,112 @@
+/* #region  Estructura*/
+form{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    font-size: 1rem;
+    gap: 1rem ;
+    
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem ;
+    width: 100%;
+}
+.equpo1 ,.equpo2{
+    background-color: rgba(251, 255, 240, 0.5) ;
+    padding: 0.5rem;
+    
+}
+/* #endregion */
+/* #region  Cargar Datos*/
+
+div input[type="text"]{
+    margin-bottom:0.3rem;
+    max-width: 50%;
+    background-color: #fbfff0;
+    color: black;
+    border:  none;
+    border-bottom: 1px solid black;
+    border-bottom-left-radius: 5px;
+    font-size: 1rem;
+    text-align: center;
+}
+div input[type="text"]::placeholder{
+    color: black;
+    
+}
+div input[type="text"]:focus,div select:focus{
+    outline: none;
+    border-radius: 5px;
+}
+div input[type="text"]:hover,div select:hover{
+    transform: translateY(3px);
+    background-color: rgba(251, 255, 240, 0.3) ;
+    cursor: pointer;
+}
+div select{
+    max-width: 50%;
+    border-bottom-right-radius: 5px;
+    font-size: 1rem;
+}
+
+/* #endregion */
+/* #region  Botones*/
+.botones{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.botones button,.botones input{
+    
+    display: inline-block;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+    background-color: #fbfff0;
+    border: 1px solid rgba(0, 0, 0);
+    border-radius: 100%;
+    box-shadow: inset -2px -2px 1px gray;
+}
+.botones button:hover,.botones input:hover{
+    box-shadow:inset -1px -1px 1px black ,inset 1px 1px 1px black;
+}
+
+/* #endregion */
+
+
+/* laptop */
+@media(min-width:1024px){
+    .botones{
+        justify-content: center;
+        gap: 4rem;
+    }
+}
+/* tablet */
+@media(max-width:844px){
+    body{
+        overflow: auto;
+    }
+    .equpo1 div{
+        width: 100%;
+    }
+    div input[type="text"]{
+        width: 100%;
+        max-width: 100%;
+        font-size: 0.7rem;
+    }
+    div select{
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 3px;
+        text-align: center;
+        font-size: 0.7rem;
+    }
+}
